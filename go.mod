@@ -3,8 +3,8 @@ module github.com/airRnot1106/goda-cmp-ext-maccy.vim
 go 1.26.0
 
 require (
-	github.com/Shougo/goda-cmp.vim v0.8.1
-	github.com/Shougo/goda.vim v0.10.0
+	github.com/Shougo/goda-cmp.vim v0.10.1
+	github.com/Shougo/goda.vim v0.14.2
 	modernc.org/sqlite v1.63.0
 )
 
